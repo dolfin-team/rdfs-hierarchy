@@ -1,0 +1,15 @@
+[package]
+name = "rdfs-hierarchy"
+version = "0.1.0"
+edition = "2024"
+description = "DAG-based rdfs:subClassOf / rdfs:subPropertyOf index with cached transitive closure"
+license = "MIT"
+keywords = ["semantic-web", "rdf", "rdfs", "ontology", "hierarchy"]
+categories = ["compilers", "parsing"]
+homepage = "https://www.dolfin.fr"
+repository = "https://github.com/dolfin-team/rdfs-hierarchy"
+readme = "README.md"
+
+[dependencies]
+oxrdf = "0.3.3"
+rustc-hash = "2.1.1"
